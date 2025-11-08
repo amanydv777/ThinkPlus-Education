@@ -1,0 +1,19 @@
+# ThinkPlus Education - robots.txt
+User-agent: *
+Allow: /
+Disallow: /.next/
+Disallow: /api/
+Disallow: /_next/
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://thinkpluseducation.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
